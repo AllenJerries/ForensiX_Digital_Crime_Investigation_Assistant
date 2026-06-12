@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+pdfplumber
+pillow
+pytesseract
+networkx
+pyvis
+plotly
+fpdf2
+python-dateutil
+requests
+opencv-python
